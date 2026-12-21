@@ -1,0 +1,1 @@
+Open CornerGrocer.sln in Visual Studio 2022 with Desktop development with C++ installed. Select Debug / x64 and press Ctrl+F5. The input file is included. The program recreates frequency.dat at startup. If your course uses another Visual Studio version, retarget the project as needed.
